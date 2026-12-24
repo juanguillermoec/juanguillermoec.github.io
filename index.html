@@ -13,7 +13,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
-<style>.nissitec-logo{display:flex;align-items:center;gap:10px;letter-spacing:.14em;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:1.3rem;color:var(--text)}.nissitec-logo .logo-mark{width:34px;height:34px;flex:none}.nissitec-logo .logo-text{color:var(--text)}.nissitec-logo .logo-text b{color:#1FB6E8;font-weight:700}.foot-brand{letter-spacing:.08em;color:var(--text)}.foot-brand span{color:#1FB6E8}.p-video{margin:-30px auto 90px;max-width:900px}.vframe{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#000}.vframe iframe{position:absolute;inset:0;width:100%;height:100%;border:0}.vcap{color:var(--muted);text-align:center;margin-top:12px;font-size:.95rem}</style>
+<style>.nissitec-logo{display:flex;align-items:center;gap:10px;letter-spacing:.14em;font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-size:1.3rem;color:var(--text)}.nissitec-logo .logo-mark{width:34px;height:34px;flex:none}.nissitec-logo .logo-text{color:var(--text)}.nissitec-logo .logo-text b{color:#1FB6E8;font-weight:700}.foot-brand{letter-spacing:.08em;color:var(--text)}.foot-brand span{color:#1FB6E8}.p-video{margin:-30px auto 90px;max-width:900px}.vframe{position:relative;aspect-ratio:16/9;border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow);background:#000}.vframe iframe,.vframe video{position:absolute;inset:0;width:100%;height:100%;border:0}.vcap{color:var(--muted);text-align:center;margin-top:12px;font-size:.95rem}</style>
 </head>
 <body>
 <div class="bg" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span><div class="grid"></div></div>
@@ -38,7 +38,7 @@
     <p class="eyebrow reveal">Hola, soy</p>
     <h1 class="reveal">Juan Guillermo<br><span class="grad">Espitia Contreras</span></h1>
     <p class="role reveal">Desarrollador de software · <span class="typed" data-words='["Java y Spring Boot","Aplicaciones de escritorio","Software para colegios","Digitalización de archivos"]'></span><span class="caret">|</span></p>
-    <p class="lead reveal">Construyo programas que resuelven problemas reales. Mis aplicaciones ya funcionan en un colegio y en una asesoría financiera en Montería, Córdoba.</p>
+    <p class="lead reveal">Construyo programas que resuelven problemas reales. Mis aplicaciones ya están en dos colegios y en una asesoría financiera de Montería, Córdoba.</p>
     <div class="hero-btns reveal">
       <a href="#proyectos" class="btn primary">Ver proyectos</a>
       <a href="#contacto" class="btn ghost">Hablemos</a>
@@ -62,15 +62,15 @@
 <!-- VIDEO NISSITEC -->
 <section id="video" class="section" style="padding-bottom:0">
   <div class="p-video reveal" style="margin:0 auto 40px">
-    <div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/ZscZ54FChzE?rel=0" title="NISSITEC: soluciones tecnológicas a la medida" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe></div>
+    <div class="vframe"><video controls preload="none" playsinline poster="video_nissitec.jpg" title="NISSITEC: soluciones tecnológicas a la medida"><source src="video_nissitec.mp4" type="video/mp4"></video></div>
     <p class="vcap">▶ NISSITEC en 1 minuto: soluciones tecnológicas a la medida</p>
   </div>
 </section>
 
 <!-- CIFRAS -->
 <section id="cifras" class="stats">
-  <div class="stat reveal"><b class="count" data-to="25173" data-sep=".">0</b><span>registros de matrícula digitalizados</span></div>
-  <div class="stat reveal"><b><span class="count" data-to="0.2" data-dec="1">0</span> s</b><span>para encontrar a un exalumno</span></div>
+  <div class="stat reveal"><b class="count" data-to="28610" data-sep=".">0</b><span>matrículas escolares en CertificaEdu</span></div>
+  <div class="stat reveal"><b class="count" data-to="2">0</b><span>colegios de Montería con CertificaEdu</span></div>
   <div class="stat reveal"><b class="count" data-to="360">0</b><span>pruebas automáticas en ReduCredito</span></div>
   <div class="stat reveal"><b><span class="count" data-to="2">0</span>+ años</b><span>creando software para clientes reales</span></div>
 </section>
@@ -81,26 +81,27 @@
 
   <article class="project reveal">
     <div class="p-media tilt">
-      <img src="certificaedu_plan_de_estudios.jpg" alt="Pantalla de administración académica de CertificaEdu" loading="lazy">
-      <img src="certificaedu_resultados.jpg" alt="Resultados de CertificaEdu en la I. E. Santa Rosa de Lima" class="p-float" loading="lazy">
+      <img src="certificaedu_pantalla_principal.jpg" alt="Pantalla principal de CertificaEdu con la ficha de una estudiante inventada" loading="lazy">
+      <img src="certificaedu_importar_notas.jpg" alt="CertificaEdu señala un error en el Excel de notas antes de guardar" class="p-float" loading="lazy">
     </div>
     <div class="p-body">
-      <span class="tag live">En uso · I. E. Santa Rosa de Lima</span>
+      <span class="tag live">En dos colegios de Montería</span>
       <h3>CertificaEdu</h3>
-      <p>Programa de escritorio para que la secretaría de un colegio encuentre a cualquier exalumno y expida su certificado de estudio en minutos, desde su archivo histórico.</p>
+      <p>Programa de escritorio para que la secretaría de un colegio encuentre a cualquier exalumno y expida su certificado de estudio en minutos, sin importar si las notas estaban en libros de papel o en Excel.</p>
       <ul class="checks">
-        <li>Digitalicé el archivo del colegio: <b>25.173 registros</b> de 12.115 estudiantes, de 1970 a 2018, con lectura asistida por IA y revisión humana.</li>
-        <li>Búsqueda en unos <b>0,2 segundos</b>, sin importar tildes ni el orden de las palabras.</li>
-        <li>Certificados en Word desde plantillas, con vista previa y registro de cada emisión.</li>
-        <li>Papelera, años lectivos, planes de estudio y respaldo automático en Google Drive.</li>
+        <li><b>I. E. Santa Rosa de Lima:</b> digitalicé 25.173 registros de 12.115 estudiantes, de 1970 a 2018, con lectura asistida por IA y revisión humana.</li>
+        <li><b>George Noble School:</b> cargué 10 años de notas (3.437 matrículas) desde archivos digitales, con certificado bilingüe.</li>
+        <li>Búsqueda en unos <b>0,2 segundos</b> y certificados en Word desde plantillas que edita el propio colegio.</li>
+        <li>Importa las notas de cada año desde Excel y señala cada error antes de guardar.</li>
+        <li>Papelera, planes de estudio, video de ayuda y copia automática en Google Drive.</li>
       </ul>
       <div class="chips"><span>Java 21</span><span>Spring Boot</span><span>JavaFX</span><span>SQLite</span><span>Hibernate</span><span>Apache POI</span><span>Google Drive API</span><span>Instalador MSI</span></div>
     </div>
   </article>
 
   <div class="p-video reveal">
-    <div class="vframe"><iframe src="https://www.youtube-nocookie.com/embed/yCdEat2_KY0?rel=0" title="CertificaEdu en 3 minutos" loading="lazy" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-    <p class="vcap">▶ CertificaEdu en 3 minutos: del libro de papel al certificado de estudio</p>
+    <div class="vframe"><video controls preload="none" playsinline poster="video_certificaedu.jpg" title="CertificaEdu en 2 minutos"><source src="video_certificaedu.mp4" type="video/mp4"></video></div>
+    <p class="vcap">▶ CertificaEdu en 2 minutos: sus notas, en papel o en Excel, y el certificado en minutos</p>
   </div>
 
   <article class="project rev reveal">
@@ -138,6 +139,7 @@
 <section id="experiencia" class="section">
   <div class="head reveal"><p class="eyebrow">Experiencia</p><h2>Mi camino hasta hoy</h2></div>
   <ol class="timeline">
+    <li class="reveal"><time>Dic. 2026</time><h4>Desarrollador · CertificaEdu</h4><p class="org">George Noble School, Montería</p><p>Adapté CertificaEdu al certificado bilingüe del colegio, cargué 10 años de notas, lo instalé y capacité al personal.</p></li>
     <li class="reveal"><time>Oct. 2026 – hoy</time><h4>Desarrollador independiente</h4><p class="org">Asesoría de reducción de créditos hipotecarios</p><p>Desarrollé ReduCredito, que ya está instalado y en uso en el computador del cliente.</p></li>
     <li class="reveal"><time>Ago. – sep. 2026</time><h4>Desarrollador · prestación de servicios</h4><p class="org">I. E. Santa Rosa de Lima, Montería</p><p>Licencia de CertificaEdu y digitalización del archivo académico histórico del colegio.</p></li>
     <li class="reveal"><time>Ene. – ago. 2026</time><h4>Soporte de la plataforma DATASISWEB</h4><p class="org">Datasistemas, Montería</p><p>Soporte a usuarios del software académico DATASISWEB en instituciones educativas.</p></li>
@@ -178,7 +180,7 @@
   <div class="contact-box reveal">
     <p class="eyebrow">Contacto</p>
     <h2>¿Tienes un proyecto en mente?</h2>
-    <p>Si tu colegio necesita digitalizar su archivo académico o tu empresa necesita un programa a la medida, escríbeme.</p>
+    <p>Si tu colegio necesita organizar su archivo académico o tu empresa necesita un programa a la medida, escríbeme.</p>
     <div class="contact-btns">
       <a class="btn primary" href="https://wa.me/573206962442" target="_blank" rel="noopener">Escríbeme por WhatsApp</a>
       <a class="btn ghost" href="mailto:juanespitiacontreras@gmail.com">juanespitiacontreras@gmail.com</a>
